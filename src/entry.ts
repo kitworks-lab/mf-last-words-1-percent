@@ -1,0 +1,1 @@
+export const ENTRY: string = "1%. No backup. Like a pharaoh, I'll be buried with my treasure: 14,000 photos of your cat.";
